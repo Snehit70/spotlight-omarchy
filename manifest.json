@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "snehit.spotlight",
+  "name": "Spotlight",
+  "version": "0.1.0",
+  "author": "snehit",
+  "description": "One search for apps, files, clipboard and screenshots, books, calculator and Helium history.",
+  "kinds": ["overlay"],
+  "keepLoaded": true,
+  "entryPoints": { "overlay": "Spotlight.qml" }
+}
