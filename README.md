@@ -78,3 +78,7 @@ node test.js
 Inspired by [Raja's Spotlight setup](https://github.com/Anuraj-dev/omarchy-spotlight). Thanks man.
 
 The photos in the video are from NASA.
+
+## License
+
+[MIT](LICENSE)
