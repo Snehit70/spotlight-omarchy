@@ -2,9 +2,7 @@
 
 Press Super + Space and type. It finds apps, files, clipboard entries, screenshots, books and browser pages, and it does math and unit conversions in the same box.
 
-[![Preview of Spotlight, click for the video with sound](media/preview.webp)](media/spotlight.mp4)
-
-[Watch the video with sound](media/spotlight.mp4)
+https://github.com/user-attachments/assets/ff328fa4-4100-474f-9466-e613ac86bc7a
 
 I built this for my own setup, so a few choices are mine. Browser search reads Helium, and books come from `~/library`.
 
